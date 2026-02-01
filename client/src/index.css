@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gov-blue: #1a4b8c;
+  --color-gov-blue-dark: #0f3460;
+  --color-gov-blue-light: #2563eb;
+  --color-gov-orange: #f97316;
+  --color-gov-orange-dark: #ea580c;
+  --color-gov-green: #16a34a;
+  --color-gov-red: #dc2626;
+  --color-gov-gray: #6b7280;
+  --color-gov-light: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn-primary {
+  @apply bg-gov-blue text-white px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:bg-gov-blue-dark shadow-md hover:shadow-lg;
+}
+
+.btn-secondary {
+  @apply bg-gov-orange text-white px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:bg-gov-orange-dark shadow-md hover:shadow-lg;
+}
+
+.btn-outline {
+  @apply border-2 border-gov-blue text-gov-blue px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:bg-gov-blue hover:text-white;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-md border border-gray-100 p-6 transition-all duration-200 hover:shadow-lg;
+}
+
+.input-field {
+  @apply w-full px-4 py-3 border border-gray-300 rounded-lg outline-none transition-all duration-200 focus:border-gov-blue focus:ring-2 focus:ring-gov-blue/20;
+}
+
+.input-with-icon {
+  @apply w-full pl-11 pr-4 py-3 border border-gray-300 rounded-lg outline-none transition-all duration-200 focus:border-gov-blue focus:ring-2 focus:ring-gov-blue/20;
+}
+
+.select-field {
+  @apply w-full px-4 py-3 border border-gray-300 rounded-lg outline-none transition-all duration-200 bg-white;
+}
+
+.badge-eligible {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-gov-green;
+}
+
+.badge-not-eligible {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-red-100 text-gov-red;
+}
+
+.badge-central {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-gov-blue;
+}
+
+.badge-state {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-orange-100 text-gov-orange;
+}
+
+.section-title {
+  @apply text-2xl font-bold text-gov-blue mb-6;
+}
+
+.gov-gradient {
+  background: linear-gradient(135deg, #1a4b8c 0%, #2563eb 100%);
+}
+
+.hero-pattern {
+  background-color: #f8fafc;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%231a4b8c' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
